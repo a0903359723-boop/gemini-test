@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <img src="https://placehold.co/50x50/333/fff?text=LOGO" alt="Logo">
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#" class="active">MAIN</a></li>
+                    <li><a href="#">GALLERY</a></li>
+                    <li><a href="#">PROJECTS</a></li>
+                    <li><a href="#">CERTIFICATIONS</a></li>
+                    <li><a href="#">CONTACTS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h2 class="light-text">PROJECT</h2>
+                <h1 class="bold-text">Lorum</h1>
+                
+                <div class="hero-controls">
+                    <button class="control-btn"><i class="fas fa-arrow-left"></i></button>
+                    <button class="control-btn"><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <div class="hero-pagination">
+                    <span class="current">01</span>
+                    <span class="slash">/</span>
+                    <span class="total">02</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://placehold.co/770x800/e0e0e0/999?text=Modern+Building" alt="Project Lorum">
+                <button class="view-project-btn">VIEW PROJECT <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="container about-inner">
+            <div class="about-gallery">
+                <div class="img-box img-1"><img src="https://placehold.co/270x265/e0e0e0/999" alt="About 1"></div>
+                <div class="img-box img-2"><img src="https://placehold.co/270x140/e0e0e0/999" alt="About 2"></div>
+                <div class="img-box img-3"><img src="https://placehold.co/270x345/e0e0e0/999" alt="About 3"></div>
+            </div>
+            <div class="about-content">
+                <h2>About</h2>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
+                <a href="#" class="read-more">READ MORE <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <h2 class="section-title">Main Focus/Mission Statement</h2>
+            <div class="mission-grid">
+                <div class="mission-item">
+                    <div class="big-number">1</div>
+                    <div class="mission-text">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed efficitur, lectus et facilisis placerat.</p>
+                    </div>
+                </div>
+                <div class="mission-item">
+                    <div class="big-number">2</div>
+                    <div class="mission-text">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed efficitur, lectus et facilisis placerat, magna mauris porttitor tortor.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects">
+        <div class="container">
+            <h2 class="section-title">Our Projects</h2>
+            <div class="project-grid">
+                <div class="project-item item-large dark-overlay">
+                    <img src="https://placehold.co/570x255/333/666?text=Sample+Project" alt="Project 1">
+                    <div class="project-info">
+                        <h3>Sample<br>Project</h3>
+                        <a href="#" class="view-more">VIEW MORE <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-item item-large">
+                    <img src="https://placehold.co/570x255/e0e0e0/999?text=Dome+Architecture" alt="Project 2">
+                </div>
+                
+                <div class="project-item item-small">
+                    <img src="https://placehold.co/370x200/e0e0e0/999?text=Stadium" alt="Project 3">
+                </div>
+                <div class="project-item item-small">
+                    <img src="https://placehold.co/470x200/e0e0e0/999?text=Residental" alt="Project 4">
+                </div>
+                <div class="project-item item-small">
+                    <img src="https://placehold.co/270x200/e0e0e0/999?text=Monument" alt="Project 5">
+                </div>
+            </div>
+            <div class="all-projects-btn-wrapper">
+                <a href="#" class="btn-dark">ALL PROJECTS <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-wrapper">
+                <form class="contact-form">
+                    <input type="text" placeholder="Name" required>
+                    <input type="tel" placeholder="Phone Number*" required>
+                    <input type="email" placeholder="E-mail*" required>
+                    <input type="text" placeholder="Interested In">
+                    <textarea placeholder="Message*" required></textarea>
+                </form>
+                <div class="contact-image">
+                    <img src="https://placehold.co/400x300/e0e0e0/999?text=Contact+Image" alt="Contact Person">
+                </div>
+            </div>
+            <button type="submit" class="btn-dark contact-submit">SEND EMAIL <i class="fas fa-arrow-right"></i></button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-col logo-col">
+                <img src="https://placehold.co/50x50/fff/333?text=LOGO" alt="Logo White">
+                <p class="brand-name">DIGITAL PROJECT</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Main</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Certifications</a></li>
+                    <li><a href="#">Contacts</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contacts</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 1234 Sample Street<br>Austin Texas 78704</li>
+                    <li><i class="fas fa-phone"></i> 512.333.2222</li>
+                    <li><i class="fas fa-envelope"></i> sampleemail@gmail.com</li>
+                </ul>
+            </div>
+
+            <div class="footer-col social-col">
+                <h4>Social Media</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2021 All Rights Reserved
+        </div>
+    </footer>
+
+</body>
+</html>
